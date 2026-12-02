@@ -10,11 +10,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
 })(window,document,'script','dataLayer','GTM-M7Z7T8K7');</script>
 <!-- End Google Tag Manager -->
+<script>document.documentElement.className+=' js';</script>
 <title>Do Zero ao Check-in</title>
-<meta name="description" content="O guia prático para juntar milhas com o que você já gasta no cartão e emitir sua primeira passagem em 30 dias.">
+<meta name="description" content="Tem uma viagem escondida na sua fatura. Aprenda, em poucos minutos por dia, a transformar os gastos do seu cartão em pontos e os pontos em passagem.">
+<meta name="theme-color" content="#141B2D">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap">
+<link rel="preload" as="image" href="img/capa-nova.jpg">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -26,480 +29,357 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="i-plane" viewBox="0 0 24 24"><path fill="currentColor" d="M21.5 15.6v-1.9l-8.2-5.1V3.3c0-.8-.6-1.5-1.3-1.5s-1.3.7-1.3 1.5v5.3l-8.2 5.1v1.9l8.2-2.6v5.2l-2.1 1.5v1.5L12 20.6l3.4 1.1v-1.5l-2.1-1.5v-5.2z"/></symbol>
   <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.5l5 5 10-11"/></symbol>
-  <symbol id="i-x" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M4 12h15m-6-6 6 6-6 6"/></symbol>
   <symbol id="i-card" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="M3 10h18M7 15h4"/></g></symbol>
-  <symbol id="i-star" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.8z"/></symbol>
-  <symbol id="i-swap" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M4 8h13l-3-3M20 16H7l3 3"/></symbol>
-  <symbol id="i-ticket" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M3 7.5h18v3a1.5 1.5 0 000 3v3H3v-3a1.5 1.5 0 000-3zM14.5 7.5v9"/></symbol>
-  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
-  <symbol id="i-cal" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></g></symbol>
-  <symbol id="i-target" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1" fill="currentColor"/></g></symbol>
-  <symbol id="i-shield" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M12 3l7.5 3v5.5c0 4.5-3.2 8.2-7.5 9.5-4.3-1.3-7.5-5-7.5-9.5V6z"/></symbol>
-  <symbol id="i-cart" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h2.5l2.2 11h10.6l2-8H6.6"/><circle cx="9" cy="19" r="1.4"/><circle cx="17" cy="19" r="1.4"/></g></symbol>
-  <symbol id="i-calc" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M8 7h8M8.5 12h.01M12 12h.01M15.5 12h.01M8.5 16h.01M12 16h.01M15.5 16h.01" stroke-linecap="round" stroke-width="2.2"/></g></symbol>
-  <symbol id="i-chat" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M4 5h16v11H9l-5 4z"/></symbol>
-  <symbol id="i-list" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M4 6l1 1 2-2M4 12l1 1 2-2M4 18l1 1 2-2" stroke-linejoin="round"/></g></symbol>
-  <symbol id="i-chart" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 20h16M7 16v-5M12 16V7M17 16v-8"/></g></symbol>
-  <symbol id="i-gift" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3.5" y="8" width="17" height="4" rx="1"/><path d="M5 12v8h14v-8M12 8v12M12 8C10.5 5 7 4 7 6.5S10 8 12 8zM12 8c1.5-3 5-4 5-1.5S14 8 12 8z"/></g></symbol>
-  <symbol id="i-lock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8 10.5V8a4 4 0 018 0v2.5"/></g></symbol>
-  <symbol id="i-print" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M7 9V3.5h10V9M7 17H4.5v-8h15v8H17"/><rect x="7" y="14" width="10" height="6.5"/></g></symbol>
+  <symbol id="i-cart" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M3 4h2.5l2.2 11h10.6l2-8H6.4"/><circle cx="9.5" cy="19" r="1.4"/><circle cx="17" cy="19" r="1.4"/></g></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M12 2.8l7.5 3v5.6c0 4.6-3.2 8.3-7.5 9.8-4.3-1.5-7.5-5.2-7.5-9.8V5.8z"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M8.8 12.2l2.3 2.3 4.2-4.6"/></symbol>
+  <symbol id="i-bell" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M6 16.5V11a6 6 0 0 1 12 0v5.5l1.5 2h-15zM10 20.5a2 2 0 0 0 4 0"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M4 5.5C6.5 4 9.5 4 12 5.8 14.5 4 17.5 4 20 5.5v13c-2.5-1.5-5.5-1.5-8 .3-2.5-1.8-5.5-1.8-8-.3zM12 5.8v13"/></symbol>
+  <symbol id="i-list" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M9 6.5h11M9 12h11M9 17.5h11M4.5 6.5h.01M4.5 12h.01M4.5 17.5h.01"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M4 5.5h16v10.5H10l-4.5 3.5V16H4z"/></symbol>
+  <symbol id="i-sum" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="M8 8h8M8 12.5h3M13 12.5h3M8 16.5h3M13 16.5h3"/></g></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></g></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="M3.5 7l8.5 6 8.5-6"/></g></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></g></symbol>
+  <symbol id="i-logo" viewBox="0 0 32 32"><path fill="currentColor" d="M16 3 29 10.5v11L16 29 3 21.5v-11z" opacity=".35"/><path fill="currentColor" d="M16 9l7 4v6l-7 4-7-4v-6z"/></symbol>
 </svg>
 
-<main id="topo">
+<main>
 
 <!-- 1. HERO -->
-<section class="hero" aria-labelledby="h-hero">
-  <div class="wrap hero-grid">
-    <div class="hero-copy">
-      <h1 id="h-hero">Sua próxima <span class="serif grad">viagem</span> já está passando no seu cartão.</h1>
-      <p class="lead">Em 30 dias você sai do zero: começa a juntar milhas com o que já gasta no mês e aprende a emitir passagem pagando menos do que pagaria em dinheiro. Sem cartão black, sem planilha complicada.</p>
-      <div class="hero-cta">
-        <a class="btn" href="#oferta">Quero embarcar nessa <svg><use href="#i-arrow"/></svg></a>
-        <a class="btn ghost" href="#bonus">Ver os 5 bônus</a>
+<header class="hero" aria-labelledby="h-hero">
+  <div class="frame" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="brand reveal"><svg><use href="#i-logo"/></svg>Milhas Clube</div>
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <span class="kicker reveal">Para quem acha que milha é coisa de rico</span>
+        <h1 id="h-hero" class="reveal">Tem uma viagem escondida <span class="grad">na sua fatura.</span></h1>
+        <p class="lead reveal">Todo mês você passa o cartão no mercado, na farmácia, no posto. E todo mês deixa para trás os pontos que poderiam virar <b>a sua próxima passagem</b>.</p>
+        <p class="punch reveal">Não é falta de dinheiro. É que ninguém te ensinou a jogar esse jogo.</p>
+        <p class="lead strong reveal">Em 30 dias, com 15 a 30 minutos por dia, você aprende. Começando pelo cartão que já está na sua carteira.</p>
+        <div class="hero-cta reveal">
+          <a class="btn" href="#oferta">Quero encontrar minha viagem <svg><use href="#i-arrow"/></svg></a>
+          <span class="price-hint">por <b>R$ 29,90</b></span>
+        </div>
+        <ul class="trust reveal">
+          <li><svg><use href="#i-check"/></svg>Sem cartão novo</li>
+          <li><svg><use href="#i-check"/></svg>Sem gastar a mais</li>
+          <li><svg><use href="#i-check"/></svg>7 dias de garantia</li>
+        </ul>
       </div>
-      <div class="chips">
-        <span><svg><use href="#i-check"/></svg>Acesso imediato</span>
-        <span><svg><use href="#i-check"/></svg>Feito para iniciantes</span>
-        <span><svg><use href="#i-check"/></svg>Garantia de 7 dias</span>
+      <div class="hero-visual reveal" data-tilt>
+        <span class="glow" aria-hidden="true"></span>
+        <div class="book"><img src="img/capa-nova.jpg" alt="Capa do e-book Do Zero ao Check-in" width="900" height="1273"></div>
       </div>
     </div>
+  </div>
+</header>
 
-    <div class="pass" role="img" aria-label="Cartão de embarque: de zero para check-in em 30 dias, passageiro você, assento 1A">
-      <div class="pass-body">
-        <div class="pass-row"><span>Cartão de embarque</span><span class="live">Embarque aberto</span></div>
-        <div class="route">
-          <div><small>DE</small><b>ZERO</b></div>
-          <div class="arc"><svg><use href="#i-plane"/></svg></div>
-          <div><small>PARA</small><b>CHECK-IN</b></div>
-        </div>
-        <div class="pass-grid">
-          <div>Passageiro<span>Você</span></div>
-          <div>Assento<span>1A</span></div>
-          <div>Voo<span>MC 030</span></div>
-          <div>Escala 1<span>Acumular</span></div>
-          <div>Escala 2<span>Cartão</span></div>
-          <div>Escala 3<span>Transferir</span></div>
-        </div>
-      </div>
-      <div class="pass-tear"></div>
-      <div class="pass-foot">
-        <div class="big grad">30<small>DIAS</small></div>
-        <div class="barcode"></div>
-      </div>
+<!-- 2. RESULTADOS: A DOR -->
+<section class="cream" aria-labelledby="h-dor">
+  <div class="wrap pain">
+    <div class="pain-copy">
+      <span class="kicker reveal">Seja sincero</span>
+      <h2 id="h-dor" class="reveal">Quantas dessas já <span class="grad">aconteceram com você?</span></h2>
+      <p class="lead reveal">Se você marcou pelo menos uma, este guia foi escrito para você.</p>
+    </div>
+    <ul class="pain-list">
+      <li class="reveal"><span class="x"><svg><use href="#i-x"/></svg></span><p>Paga a fatura todo mês e <b>não recebe nada de volta</b> além do extrato.</p></li>
+      <li class="reveal"><span class="x"><svg><use href="#i-x"/></svg></span><p>Vê gente postando viagem "paga com milhas" e pensa: <b>isso não é para mim.</b></p></li>
+      <li class="reveal"><span class="x"><svg><use href="#i-x"/></svg></span><p>Tem pontos em algum lugar, mas <b>não sabe quanto valem</b> nem quando vencem.</p></li>
+      <li class="reveal"><span class="x"><svg><use href="#i-x"/></svg></span><p>Já tentou entender, travou em "paridade" e "transferência" e <b>desistiu.</b></p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- 3. A VIRADA (com a foto do celular) -->
+<section class="dark" aria-labelledby="h-virada">
+  <div class="wrap split">
+    <figure class="glow-card reveal">
+      <img src="img/celular-cafe-aeroporto.jpg" alt="Celular com app de milhas, passaporte e café numa mesa de aeroporto" width="1376" height="768" loading="lazy">
+    </figure>
+    <div class="split-copy">
+      <span class="kicker reveal">A verdade</span>
+      <h2 id="h-virada" class="reveal">O problema nunca foi o seu salário. Foi ninguém ter te <span class="grad">mostrado o caminho.</span></h2>
+      <p class="lead reveal">Quem viaja com milhas <b>não é mais rico que você.</b> Só aprendeu meia dúzia de regras que os bancos não fazem questão de explicar.</p>
+      <p class="punch reveal">Agora é a sua vez.</p>
     </div>
   </div>
 </section>
 
-<!-- 2. RESULTADOS -->
-<section class="tint" aria-labelledby="h-res1">
+<!-- 3.1 ENTREGÁVEL + DETALHES -->
+<section class="dark deep" id="guia" aria-labelledby="h-guia">
   <div class="wrap">
-    <div class="head">
-      <span class="eyebrow">O que muda em 30 dias</span>
-      <h2 id="h-res1">Do cartão parado ao <span class="serif grad">plano de voo</span> pronto.</h2>
-      <p class="lead">Não é promessa de viagem grátis. É o que você terá feito, e o que vai saber decidir, ao fim de cada etapa do guia.</p>
+    <div class="product">
+      <div class="product-visual reveal">
+        <span class="glow" aria-hidden="true"></span>
+        <div class="book big"><img src="img/capa-nova.jpg" alt="" width="900" height="1273" loading="lazy"></div>
+      </div>
+      <div class="product-copy">
+        <span class="kicker reveal">Apresento o</span>
+        <h2 id="h-guia" class="reveal">Do Zero ao Check-in: o atalho que eu queria ter <span class="grad">quando comecei.</span></h2>
+        <p class="lead reveal">Um manual guiado que transforma um assunto confuso em <b>tarefas pequenas, uma por dia.</b></p>
+        <p class="lead reveal">Você não precisa saber nada antes. Só seguir o próximo passo.</p>
+        <div class="specs reveal">
+          <div><b>30</b><span>lições curtas</span></div>
+          <div><b>49</b><span>páginas</span></div>
+          <div><b>4</b><span>fichas prontas</span></div>
+          <div><b>0</b><span>gasto extra</span></div>
+        </div>
+      </div>
     </div>
-    <ol class="milestones">
-      <li class="milestone"><span class="k">Dia 1</span><h3>Sua viagem vira uma meta</h3><p>Você pesquisa um voo real e descobre quantas milhas precisa juntar para ele.</p></li>
-      <li class="milestone"><span class="k">Dia 7</span><h3>Nenhum ponto se perde</h3><p>Contas criadas com segurança, gastos concentrados em um só programa e a planilha de controle rodando.</p></li>
-      <li class="milestone end"><span class="k">Dia 30</span><h3>Você sabe a hora de agir</h3><p>Quando transferir, quanto transferir e se a passagem sai mais barata com milhas ou em reais.</p></li>
+    <ol class="journey">
+      <li class="reveal"><span class="wk">Semana 1</span><h3>Descubra o que você já tem</h3><p>Escolha a viagem dos sonhos, veja quanto custa e encontre os pontos que você nem sabia que tinha.</p></li>
+      <li class="reveal"><span class="wk">Semana 2</span><h3>Pontos sem gastar mais</h3><p>Ganhe pontos extras nas compras que você já ia fazer. Mesmo que seu cartão não pontue.</p></li>
+      <li class="reveal"><span class="wk">Semana 3</span><h3>O cartão certo</h3><p>Saiba se o seu cartão trabalha a seu favor ou só te cobra anuidade.</p></li>
+      <li class="reveal"><span class="wk">Semana 4</span><h3>Pontos viram passagem</h3><p>Transfira na hora certa e saiba quando a milha vale mais que o dinheiro.</p></li>
     </ol>
-    <div class="stats">
-      <div class="stat"><b class="grad">20% a 80%</b><p>Faixa de bônus de transferência nas promoções de 2026 analisadas no guia.</p></div>
-      <div class="stat"><b class="grad">2h35</b><p>É todo o tempo da primeira semana. Uns 20 minutos por dia.</p></div>
-      <div class="stat"><b class="grad">R$ 0</b><p>Para criar as contas e começar a acumular com o cartão que você já tem.</p></div>
+    <div class="outcome reveal">
+      <p class="o-label">Ao final dos 30 dias, você terá</p>
+      <ul>
+        <li><svg><use href="#i-check"/></svg>Sua viagem-alvo escolhida e com preço pesquisado</li>
+        <li><svg><use href="#i-check"/></svg>A resposta: seu cartão vale a pena ou não?</li>
+        <li><svg><use href="#i-check"/></svg>Seus pontos e prazos anotados nas fichas</li>
+        <li><svg><use href="#i-check"/></svg>Uma emissão simulada, do começo ao fim</li>
+      </ul>
+      <a class="btn" href="#oferta">Quero começar hoje <svg><use href="#i-arrow"/></svg></a>
     </div>
   </div>
 </section>
 
-<!-- 3. ENTREGÁVEL -->
-<section class="light" id="guia" aria-labelledby="h-guia">
-  <div class="wrap product">
-    <div class="ebook big" aria-hidden="true">
-      <div class="ebook-cover"><small>GUIA PRÁTICO · MILHAS CLUBE</small><div><b>Do zero<br>ao <em>check-in</em></b><div class="strip"></div></div><span class="pages"></span></div>
-    </div>
-    <div class="product-copy">
-      <span class="eyebrow">O guia</span>
-      <h2 id="h-guia">Do Zero ao <span class="nowrap">Check-in:</span><span class="serif">o passo a passo</span> que cabe no seu celular.</h2>
-      <p class="lead">Um guia prático em PDF, escrito para quem nunca juntou uma milha. Sem jargão e sem enrolação: cada etapa termina com uma tarefa curta e um critério claro de "pronto".</p>
-      <dl class="specs">
-        <div><dt>15</dt><dd>páginas diretas</dd></div>
-        <div><dt>7</dt><dd>passos na primeira semana</dd></div>
-        <div><dt>5</dt><dd>fórmulas de decisão</dd></div>
-        <div><dt>4</dt><dd>fichas para imprimir</dd></div>
-      </dl>
-    </div>
-  </div>
-</section>
-
-<!-- 3.1 DETALHES DO ENTREGÁVEL -->
-<section class="light" style="padding-top:0" aria-labelledby="h-dentro">
+<!-- 3.2 DEPOIMENTOS: PROVA DO AUTOR (prints reais) -->
+<section class="cream" aria-labelledby="h-prova">
   <div class="wrap">
-    <div class="head">
-      <span class="eyebrow">Página por página</span>
-      <h2 id="h-dentro">Tudo o que você precisa. <span class="serif">Nada</span> do que te confunde.</h2>
+    <div class="head center">
+      <span class="kicker reveal">Na minha conta, não na teoria</span>
+      <h2 id="h-prova" class="reveal">Eu não ensino o que <span class="grad">eu não faço.</span></h2>
+      <p class="lead reveal">Prints reais das minhas contas, usando o mesmo método do guia.</p>
     </div>
-    <div class="tiles">
-      <div class="tile"><span class="ic"><svg><use href="#i-cal"/></svg></span><span class="pg">Pág. 3</span><h3>Mapa de 7 dias</h3><p>Um passo por dia, cerca de 20 minutos cada.</p></div>
-      <div class="tile"><span class="ic"><svg><use href="#i-target"/></svg></span><span class="pg">Pág. 4</span><h3>Sua viagem-alvo</h3><p>Pesquise um voo real e transforme em meta de milhas.</p></div>
-      <div class="tile"><span class="ic"><svg><use href="#i-shield"/></svg></span><span class="pg">Pág. 4</span><h3>Contas sem golpe</h3><p>Cadastro seguro e os golpes mais comuns para você nunca cair.</p></div>
-      <div class="tile"><span class="ic"><svg><use href="#i-cart"/></svg></span><span class="pg">Pág. 5</span><h3>Shopping do programa</h3><p>Pontos extras nas compras online que você já faz.</p></div>
-      <div class="tile"><span class="ic"><svg><use href="#i-calc"/></svg></span><span class="pg">Pág. 6 e 8</span><h3>Clube e cartão na ponta do lápis</h3><p>Descubra se a assinatura e a anuidade se pagam.</p></div>
-      <div class="tile"><span class="ic"><svg><use href="#i-swap"/></svg></span><span class="pg">Fórmulas</span><h3>As 5 fórmulas</h3><p>Decidem cartão, transferência e emissão com uma conta simples, sem achismo.</p></div>
-      <div class="tile"><span class="ic"><svg><use href="#i-chart"/></svg></span><span class="pg">Plano</span><h3>Plano de 30 dias</h3><p>O que fazer em cada semana até estar pronto para emitir.</p></div>
-      <div class="tile"><span class="ic"><svg><use href="#i-list"/></svg></span><span class="pg">Pág. 13 e 14</span><h3>Checklist de emissão</h3><p>7 verificações antes de usar suas milhas.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- 3.2 RESULTADOS DO AUTOR: MEUS PONTOS (prints reais) -->
-<section class="proof" aria-labelledby="h-prova">
-  <div class="wrap">
-    <div class="head">
-      <span class="eyebrow">Prova, não promessa</span>
-      <h2 id="h-prova">Eu uso o que <span class="serif grad">ensino no guia.</span></h2>
-      <p class="lead">Prints das minhas próprias contas de pontos. Sem montagem e sem número arredondado.</p>
-    </div>
-    <div class="proof-grid">
-      <figure class="print wide">
+    <div class="proof">
+      <figure class="print wide reveal">
         <div class="shot">
           <picture>
             <source media="(max-width:620px)" srcset="img/pontos-livelo-saldo-mobile.png">
-            <img src="img/pontos-livelo-saldo.png" alt="Extrato da Livelo com saldo de 24.437 pontos, atualizado em 12/11/2026" width="1203" height="298">
+            <img src="img/pontos-livelo-saldo.png" alt="Extrato da Livelo com saldo de 24.437 pontos, atualizado em 12/11/2026" width="1203" height="298" loading="lazy">
           </picture>
         </div>
-        <figcaption><b>24.437 pontos na Livelo</b>, sem nenhum ponto perto de expirar.</figcaption>
+        <figcaption><b>24.437 pontos na Livelo</b>, sem nenhum ponto perto de vencer.</figcaption>
       </figure>
-      <figure class="print">
-        <div class="shot"><img src="img/pontos-clube-livelo.png" alt="Extrato do Clube Livelo: todo mês 1.000 pontos do plano e mais 1.167 a 1.417 pontos de bônus" width="770" height="618" loading="lazy"></div>
-        <figcaption><b>Clube Livelo rendendo mais que o dobro:</b> todo mês entram 1.000 pontos do plano e mais 1.167 a 1.417 de bônus. É a conta do "clube na ponta do lápis" do guia.</figcaption>
-      </figure>
-      <figure class="print">
-        <div class="shot"><img src="img/pontos-inter-loop.png" alt="App do Inter com 7.888 pontos Loop, faltando 2.112 para 10.000 milhas Smiles" width="427" height="510" loading="lazy"></div>
-        <figcaption><b>7.888 pontos no Inter Loop:</b> faltam 2.112 para trocar por 10.000 milhas Smiles.</figcaption>
+      <div class="proof-col">
+        <figure class="print reveal">
+          <div class="shot"><img src="img/pontos-inter-loop-topo.png" alt="App do Inter com 7.888 pontos Loop" width="427" height="250" loading="lazy"></div>
+          <figcaption><b>7.888 pontos no Inter</b>, quase o suficiente para 10.000 milhas Smiles.</figcaption>
+        </figure>
+        <div class="proof-quote reveal">
+          <p>O passo a passo que eu uso nas minhas contas está todo no guia, explicado para <b>quem está começando do zero</b>.</p>
+        </div>
+      </div>
+      <figure class="print reveal">
+        <div class="shot"><img src="img/pontos-clube-livelo.png" alt="Extrato da Livelo com créditos mensais do Clube Livelo" width="770" height="618" loading="lazy"></div>
+        <figcaption><b>Pontos caindo todo mês</b>, no automático.</figcaption>
       </figure>
     </div>
-    <p class="proof-note">Resultados meus. Os seus dependem de quanto você gasta no cartão e de quais programas usa.</p>
+    <p class="note reveal">Resultados meus. Os seus dependem de quanto você gasta no cartão.</p>
+    <div class="mid-cta reveal">
+      <a class="btn" href="#oferta">Quero aprender o mesmo método <svg><use href="#i-arrow"/></svg></a>
+    </div>
   </div>
 </section>
 
 <!-- 4. BÔNUS -->
-<section class="tint" id="bonus" aria-labelledby="h-bonus">
+<section class="dark" id="bonus" aria-labelledby="h-bonus">
   <div class="wrap">
-    <div class="head">
-      <span class="eyebrow">De presente</span>
-      <h2 id="h-bonus">E você ainda leva <span class="serif grad">5 bônus</span>, sem pagar nada a mais.</h2>
+    <div class="head center">
+      <span class="kicker reveal">Bônus inclusos no e-book</span>
+      <h2 id="h-bonus" class="reveal">E dentro do guia você ainda encontra <span class="grad">5 bônus</span> para nunca mais se perder.</h2>
+      <p class="lead reveal">Tudo no mesmo PDF, sem custo extra, para consultar sempre que bater a dúvida.</p>
     </div>
     <div class="bonus-grid">
-      <div class="bonus-card"><span class="n">Bônus 01</span><span class="ic"><svg><use href="#i-chart"/></svg></span><h3>Ranking de cartões 2026</h3><p>Do Inter Gold grátis aos Visa Infinite, verificado em 06/10/2026.</p></div>
-      <div class="bonus-card"><span class="n">Bônus 02</span><span class="ic"><svg><use href="#i-list"/></svg></span><h3>Fluxograma "Decida em 1 minuto"</h3><p>Para saber na hora se uma promoção vale a pena.</p></div>
-      <div class="bonus-card"><span class="n">Bônus 03</span><span class="ic"><svg><use href="#i-chat"/></svg></span><h3>Mensagem de isenção</h3><p>Pronta para colar no chat do banco e pedir desconto na anuidade.</p></div>
-      <div class="bonus-card"><span class="n">Bônus 04</span><span class="ic"><svg><use href="#i-swap"/></svg></span><h3>Transferir com bônus</h3><p>As regras escondidas que fazem gente perder a promoção.</p></div>
-      <div class="bonus-card"><span class="n">Bônus 05</span><span class="ic"><svg><use href="#i-print"/></svg></span><h3>Planilha e 4 fichas</h3><p>Controle de pontos e validades, mais fichas para imprimir.</p></div>
+      <article class="bonus reveal"><span class="num">01</span><div class="b-top"><span class="ic"><svg><use href="#i-book"/></svg></span><span class="tag">Incluso no e-book</span></div><h3>Dicionário de bolso</h3><p>Todo "milhês" traduzido para o português. Nunca mais trave numa palavra.</p></article>
+      <article class="bonus reveal"><span class="num">02</span><div class="b-top"><span class="ic"><svg><use href="#i-list"/></svg></span><span class="tag">Incluso no e-book</span></div><h3>4 fichas prontas</h3><p>Sua viagem, seu cartão, suas compras e seus saldos num lugar só.</p></article>
+      <article class="bonus reveal"><span class="num">03</span><div class="b-top"><span class="ic"><svg><use href="#i-card"/></svg></span><span class="tag">Incluso no e-book</span></div><h3>Raio-x de cartões reais</h3><p>Como ler as regras dos cartões e não cair em promessa de banco.</p></article>
+      <article class="bonus reveal"><span class="num">04</span><div class="b-top"><span class="ic"><svg><use href="#i-sum"/></svg></span><span class="tag">Incluso no e-book</span></div><h3>Resumo das contas</h3><p>As contas do guia numa página só, para decidir em segundos.</p></article>
+      <article class="bonus reveal"><span class="num">05</span><div class="b-top"><span class="ic"><svg><use href="#i-chat"/></svg></span><span class="tag">Incluso no e-book</span></div><h3>Consulta rápida</h3><p>As dúvidas mais comuns respondidas e onde confirmar cada regra.</p></article>
+    </div>
+    <div class="mid-cta reveal">
+      <a class="btn" href="#oferta">Quero o guia com os 5 bônus <svg><use href="#i-arrow"/></svg></a>
+      <span>R$ 29,90 · pagamento único · 7 dias de garantia</span>
     </div>
   </div>
 </section>
 
-<!-- 5. RESULTADOS: SIMULADOR -->
-<section class="light" aria-labelledby="h-sim">
-  <div class="wrap">
-    <div class="head">
-      <span class="eyebrow">A conta na prática</span>
-      <h2 id="h-sim">Quanto o seu gasto de todo mês <span class="serif">pode virar</span>.</h2>
-      <p class="lead">Mexa nos números e veja o efeito de transferir na hora certa. Essa diferença é exatamente o que o guia te ensina a não deixar passar.</p>
+<!-- 5. RESULTADOS: O DESEJO -->
+<section class="desire" aria-labelledby="h-desejo">
+  <div class="wrap split rev">
+    <div class="split-copy">
+      <span class="kicker reveal">Agora imagine</span>
+      <h2 id="h-desejo" class="reveal">Você no portão de embarque, com a passagem <span class="grad">que o seu cartão pagou.</span></h2>
+      <ul class="no-list reveal">
+        <li><svg><use href="#i-x"/></svg>Sem parcelar em 10 vezes.</li>
+        <li><svg><use href="#i-x"/></svg>Sem esperar "sobrar dinheiro".</li>
+      </ul>
+      <p class="lead reveal">Só gastos que você ia fazer de qualquer jeito, <b>finalmente trabalhando para você.</b></p>
+      <figure class="emission reveal">
+        <img src="img/emissao-ilustrativa.jpg" alt="Ilustração de uma emissão: Belo Horizonte para Rio de Janeiro por 42.000 milhas mais R$ 68,90" width="1200" height="800" loading="lazy">
+        <figcaption>Imagem ilustrativa</figcaption>
+      </figure>
     </div>
-    <form class="sim" onsubmit="return false">
-      <div class="sim-in">
-        <label class="sim-label" for="gasto">Quanto você gasta no cartão por mês <output id="gasto-out" for="gasto">R$ 3.000</output></label>
-        <input type="range" id="gasto" min="500" max="15000" step="250" value="3000">
-        <fieldset class="seg">
-          <legend class="sim-label">Quanto seu cartão pontua (por dólar)</legend>
-          <label><input type="radio" name="ppd" value="1" checked><span>1 pt</span></label>
-          <label><input type="radio" name="ppd" value="1.5"><span>1,5 pt</span></label>
-          <label><input type="radio" name="ppd" value="2"><span>2 pts</span></label>
-          <label><input type="radio" name="ppd" value="2.5"><span>2,5 pts</span></label>
-        </fieldset>
-        <fieldset class="seg">
-          <legend class="sim-label">Bônus da promoção de transferência</legend>
-          <label><input type="radio" name="bonus" value="30"><span>30%</span></label>
-          <label><input type="radio" name="bonus" value="60" checked><span>60%</span></label>
-          <label><input type="radio" name="bonus" value="80"><span>80%</span></label>
-        </fieldset>
-      </div>
-      <div class="sim-out" aria-live="polite">
-        <div class="row"><span>Pontos por ano</span><b id="o-pts">6.545</b></div>
-        <div class="row"><span>Transferindo sem promoção</span><b id="o-sem">6.545 milhas</b></div>
-        <div class="row hi"><span>Transferindo com <span id="o-bpct">60%</span> de bônus</span><b id="o-com">10.472 milhas</b></div>
-        <p class="diff"><b id="o-diff">+3.927 milhas</b> por ano só por esperar a promoção certa.</p>
-      </div>
-    </form>
-    <p class="note">Simulação com dólar a R$ 5,50 e a mesma pontuação o ano todo, sem contar compras no shopping do programa. O resultado real depende do seu cartão e das promoções do momento.</p>
-  </div>
-</section>
-
-<!-- 5.1 DETALHES DO ENTREGÁVEL: PLANO -->
-<section aria-labelledby="h-plano">
-  <div class="wrap">
-    <div class="head">
-      <span class="eyebrow">Seu plano de voo</span>
-      <h2 id="h-plano">4 semanas para sair do zero e saber <span class="serif grad">exatamente</span> quando agir.</h2>
-    </div>
-    <div class="weeks">
-      <div class="week"><span class="n">01</span><span class="k">Semana 1 · A base</span><p>Os 7 passos da Parte 1: contas criadas, gastos concentrados, planilha pronta.</p></div>
-      <div class="week"><span class="n">02</span><span class="k">Semana 2 · Pontos extras</span><p>Portal de compras em toda compra online, com cada pontuação anotada.</p></div>
-      <div class="week"><span class="n">03</span><span class="k">Semana 3 · O cartão certo</span><p>Você compara seu cartão com 1 ou 2 opções e decide se pede outro.</p></div>
-      <div class="week last"><span class="n">04</span><span class="k">Semana 4 · Pronto para emitir</span><p>Acompanha promoções, calcula a transferência e escolhe a hora certa.</p></div>
-    </div>
+    <figure class="glow-card tall reveal">
+      <img src="img/cartao-embarque.jpg" alt="Mão segurando um cartão de embarque no aeroporto" width="1376" height="768" loading="lazy">
+    </figure>
   </div>
 </section>
 
 <!-- 5.2 COISAS BOAS DE TER COMPRADO -->
-<section class="tint" aria-labelledby="h-boas">
-  <div class="wrap benefits">
-    <figure class="photo-frame">
-      <img src="img/aeroporto.jpg" alt="Viajante no saguão do aeroporto olhando um avião decolar" loading="lazy">
-      <figcaption class="photo-cap"><span>Depois do guia</span><b>Você para de assistir e começa a embarcar.</b></figcaption>
-    </figure>
-    <div class="benefits-copy">
-      <span class="eyebrow">O que fica mais fácil</span>
-      <h2 id="h-boas">A partir de agora, <span class="serif grad">milha vira decisão</span>, não sorte.</h2>
-      <ul class="benefit-list">
-        <li><svg><use href="#i-check"/></svg><div><b>Seus pontos param de vencer</b><p>A planilha de controle mostra o que você tem e quando expira.</p></div></li>
-        <li><svg><use href="#i-check"/></svg><div><b>Promoção deixa de ser chute</b><p>Em 1 minuto você sabe se um bônus de transferência vale a pena.</p></div></li>
-        <li><svg><use href="#i-check"/></svg><div><b>Anuidade só se ela se pagar</b><p>A conta mostra se o cartão compensa para o seu gasto, ou se é hora de pedir isenção.</p></div></li>
-        <li><svg><use href="#i-check"/></svg><div><b>Emissão sem medo de pagar mais</b><p>Você compara milha e dinheiro antes de emitir, sempre.</p></div></li>
-        <li><svg><use href="#i-check"/></svg><div><b>Um plano, não dicas soltas</b><p>Você sabe o próximo passo, em vez de maratonar vídeo no YouTube.</p></div></li>
-        <li><svg><use href="#i-check"/></svg><div><b>Golpe fica de fora</b><p>Você reconhece os golpes mais comuns antes de cair neles.</p></div></li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<!-- 5.5 BÔNUS + DETALHES DOS BÔNUS -->
-<section class="light" aria-labelledby="h-bonus2">
+<section class="cream" aria-labelledby="h-boas">
   <div class="wrap">
-    <div class="head">
-      <span class="eyebrow">Os bônus em detalhe</span>
-      <h2 id="h-bonus2">Cada bônus resolve <span class="serif">um problema real</span>.</h2>
+    <div class="head center">
+      <span class="kicker reveal">O que muda na sua vida</span>
+      <h2 id="h-boas" class="reveal">Depois do guia, milha deixa de ser <span class="grad">sorte.</span></h2>
     </div>
-    <div class="bonus-rows">
-      <article class="bonus-row">
-        <span class="num">01</span>
-        <span class="ic"><svg><use href="#i-chart"/></svg></span>
-        <div><h3>Ranking de cartões 2026</h3><p>Os cartões que pontuam, do Inter Gold sem anuidade aos Visa Infinite, organizados em um ranking com dados verificados em 06/10/2026.</p></div>
-        <span class="when">Use quando for escolher ou trocar de cartão</span>
-      </article>
-      <article class="bonus-row">
-        <span class="num">02</span>
-        <span class="ic"><svg><use href="#i-list"/></svg></span>
-        <div><h3>Fluxograma "Decida em 1 minuto"</h3><p>Uma página com perguntas de sim ou não que mostra se uma promoção de transferência vale a pena para você, ou se é melhor esperar.</p></div>
-        <span class="when">Use quando aparecer uma promoção</span>
-      </article>
-      <article class="bonus-row">
-        <span class="num">03</span>
-        <span class="ic"><svg><use href="#i-chat"/></svg></span>
-        <div><h3>Mensagem de isenção</h3><p>Um texto pronto para copiar e colar no chat do banco pedindo desconto ou isenção da anuidade.</p></div>
-        <span class="when">Use quando a anuidade chegar na fatura</span>
-      </article>
-      <article class="bonus-row">
-        <span class="num">04</span>
-        <span class="ic"><svg><use href="#i-swap"/></svg></span>
-        <div><h3>Guia de transferência com bônus</h3><p>As regras escondidas que fazem gente perder o bônus da promoção, explicadas antes de você transferir.</p></div>
-        <span class="when">Use antes de transferir pontos</span>
-      </article>
-      <article class="bonus-row">
-        <span class="num">05</span>
-        <span class="ic"><svg><use href="#i-print"/></svg></span>
-        <div><h3>Planilha de controle e 4 fichas</h3><p>Uma planilha para acompanhar pontos, milhas e validades, e 4 fichas para imprimir e preencher.</p></div>
-        <span class="when">Use para ter tudo em um lugar só</span>
-      </article>
-    </div>
+    <ul class="benefit-grid">
+      <li class="reveal"><span class="ic"><svg><use href="#i-card"/></svg></span><b>Seu cartão trabalha para você</b><p>E não só para o banco.</p></li>
+      <li class="reveal"><span class="ic"><svg><use href="#i-cart"/></svg></span><b>Cada compra vira um passo da viagem</b><p>Sem gastar um real a mais.</p></li>
+      <li class="reveal"><span class="ic"><svg><use href="#i-bell"/></svg></span><b>Nenhum ponto vence esquecido</b><p>Tudo anotado, com lembretes.</p></li>
+      <li class="reveal"><span class="ic"><svg><use href="#i-shield"/></svg></span><b>Golpe? Você reconhece de longe</b><p>Ninguém "libera seus pontos" por você.</p></li>
+    </ul>
   </div>
 </section>
 
-<!-- 6. ÂNCORA DE PREÇO -->
-<section class="tint" aria-labelledby="h-ancora">
-  <div class="wrap anchor">
-    <div class="anchor-copy">
-      <span class="eyebrow">Faça as contas</span>
-      <h2 id="h-ancora">Quanto custa <span class="serif grad">continuar sem método</span>?</h2>
-      <p class="lead">Cada um desses erros custa mais do que o guia. Evitar um só já paga o investimento.</p>
-    </div>
-    <div class="bill">
-      <span class="bill-k">A conta de quem faz sem método</span>
-      <div class="bill-row"><span>Anuidade de um cartão que não se paga</span><b>pode passar de R$ 1.000/ano</b></div>
-      <div class="bill-row"><span>Transferir pontos fora da promoção</span><b>20% a 80% menos milhas</b></div>
-      <div class="bill-row"><span>Emitir com milhas quando o dinheiro sai mais barato</span><b>R$ 133 a mais no exemplo do guia</b></div>
-      <div class="bill-row"><span>Pontos esquecidos que vencem</span><b>perdidos de vez</b></div>
-      <div class="bill-total">
-        <span>Guia completo + 5 bônus</span>
-        <b class="grad">R$ 29,90</b>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- 7. BOTÃO DE COMPRA: OFERTA -->
+<!-- 6 + 7. ÂNCORA DE PREÇO E BOTÃO DE COMPRA -->
 <section class="offer" id="oferta" aria-labelledby="h-oferta">
   <div class="wrap">
     <div class="head center">
-      <span class="eyebrow">Seu cartão de embarque</span>
-      <h2 id="h-oferta">Uma passagem bem emitida <span class="serif grad">já paga o guia.</span></h2>
+      <span class="kicker reveal">Seu cartão de embarque</span>
+      <h2 id="h-oferta" class="reveal">Menos que um lanche no aeroporto. <span class="grad">Para aprender a viajar a vida toda.</span></h2>
     </div>
-    <div class="ticket">
-      <div class="ebook" aria-hidden="true">
-        <div class="ebook-cover"><small>GUIA PRÁTICO · MILHAS CLUBE</small><div><b>Do zero<br>ao <em>check-in</em></b><div class="strip"></div></div><span class="pages"></span></div>
-      </div>
-      <div class="ticket-list">
-        <h3>Você recebe</h3>
-        <ul>
-          <li><svg><use href="#i-check"/></svg><span>Guia completo em PDF, 15 páginas</span></li>
-          <li><svg><use href="#i-check"/></svg><span>Mapa de 7 dias com critério de "pronto"</span></li>
-          <li><svg><use href="#i-check"/></svg><span>As 5 fórmulas que decidem cartão, transferência e emissão</span></li>
-          <li><svg><use href="#i-check"/></svg><span>Plano de 30 dias, semana a semana</span></li>
-        </ul>
-        <h3 class="bonus-title"><span class="bonus-tag">+ Bônus</span>De presente, sem pagar nada a mais</h3>
-        <ul class="bonus-list">
-          <li><svg><use href="#i-star"/></svg><span><b>Bônus 1:</b> Ranking de cartões 2026</span></li>
-          <li><svg><use href="#i-star"/></svg><span><b>Bônus 2:</b> Fluxograma "Decida em 1 minuto"</span></li>
-          <li><svg><use href="#i-star"/></svg><span><b>Bônus 3:</b> Mensagem de isenção da anuidade</span></li>
-          <li><svg><use href="#i-star"/></svg><span><b>Bônus 4:</b> Guia de transferência com bônus</span></li>
-          <li><svg><use href="#i-star"/></svg><span><b>Bônus 5:</b> Planilha de controle e 4 fichas</span></li>
-        </ul>
-      </div>
-      <div class="ticket-buy">
-        <span class="k">Pagamento único</span>
-        <div class="price"><sup>R$</sup>29<span class="cents">,90</span></div>
-        <a class="btn" href="https://pay.kiwify.com.br/9yKvk0i">Quero embarcar agora</a>
-        <span class="small">Acesso imediato no seu e-mail</span>
-        <span class="secure"><svg><use href="#i-lock"/></svg>Pagamento seguro pela Kiwify</span>
+    <div class="offer-card reveal">
+      <div class="offer-inner">
+        <div class="offer-book"><img src="img/capa-nova.jpg" alt="" width="900" height="1273" loading="lazy"></div>
+        <div class="offer-list">
+          <p class="o-label">Tudo o que você recebe hoje</p>
+          <ul>
+            <li><svg><use href="#i-check"/></svg><span>E-book Do Zero ao Check-in <small>Manual guiado com 49 páginas</small></span></li>
+            <li><svg><use href="#i-check"/></svg>30 lições curtas, uma por dia</li>
+            <li><svg><use href="#i-check"/></svg><span>5 bônus inclusos no e-book <small>Dicionário, fichas, cartões, contas e consulta rápida</small></span></li>
+            <li><svg><use href="#i-check"/></svg>Acesso imediato no seu e-mail</li>
+            <li><svg><use href="#i-check"/></svg>7 dias de garantia</li>
+          </ul>
+        </div>
+        <div class="offer-price">
+          <p class="o-label">Pagamento único</p>
+          <p class="price"><small>R$</small>29<sup>,90</sup></p>
+          <p class="o-small">Menos de R$ 1 por dia de guia</p>
+          <a class="btn block" href="https://pay.kiwify.com.br/9yKvk0i">Quero meu guia agora <svg><use href="#i-arrow"/></svg></a>
+          <p class="o-meta"><svg><use href="#i-lock"/></svg>Pagamento seguro pela Kiwify</p>
+        </div>
       </div>
     </div>
-    <div class="guarantee">
-      <div class="seal">7<small>DIAS</small></div>
-      <div>
-        <h3 style="margin-bottom:6px">Garantia incondicional de 7 dias</h3>
-        <p>Leia o guia e faça os primeiros passos. Se achar que não valeu, peça o reembolso em até 7 dias e você recebe 100% do valor de volta.</p>
-      </div>
+    <div class="guarantee reveal">
+      <span class="seal"><b>7</b>dias</span>
+      <div><h3>O risco é todo meu</h3><p>Leia e faça as primeiras lições. Se em 7 dias achar que não valeu, peça o reembolso e <b>recebe 100% do seu dinheiro de volta.</b> Sem perguntas.</p></div>
     </div>
   </div>
 </section>
 
-<!-- 7.1 RESULTADOS: A REGRA DA EMISSÃO -->
-<section class="light" aria-labelledby="h-regra">
-  <div class="wrap rule">
-    <div class="rule-copy">
-      <span class="eyebrow">A regra de ouro</span>
-      <h2 id="h-regra">Milha ou dinheiro? <span class="serif">Uma conta</span> decide.</h2>
-      <p class="lead">É assim que você para de queimar milhas em passagem que sairia mais barata em reais. No guia você aprende a fazer essa conta em qualquer emissão.</p>
-    </div>
-    <div class="rule-card">
-      <span class="tag">Exemplo ilustrativo</span>
-      <div class="rule-opts">
-        <div><small>Em dinheiro</small><b>R$ 890</b></div>
-        <span class="or">ou</span>
-        <div><small>Em milhas</small><b>20.000</b><span>+ R$ 45 de taxas</span></div>
-      </div>
-      <div class="rule-math">
-        <small>Quanto vale cada mil milhas nessa emissão</small>
-        <p>(R$ 890 − R$ 45) ÷ 20 = <b class="grad">R$ 42,25</b></p>
-      </div>
-      <ul class="rule-verdict">
-        <li class="yes"><svg><use href="#i-check"/></svg><span>Suas milhas custaram <b>menos</b> que isso? Emita com milhas.</span></li>
-        <li class="no"><svg><use href="#i-x"/></svg><span>Custaram <b>mais</b>? Pague em reais e guarde as milhas.</span></li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<!-- 7.2 RESULTADOS DO AUTOR: MINHAS VIAGENS (fotos reais) -->
-<section aria-labelledby="h-viagens">
+<!-- 7.2 DEPOIMENTOS: VIAGENS DO AUTOR (fotos reais) -->
+<section class="cream" aria-labelledby="h-viagens">
   <div class="wrap">
     <div class="head center">
-      <span class="eyebrow">Diário de bordo</span>
-      <h2 id="h-viagens">Da Serra Gaúcha <span class="serif grad">a Aracaju.</span></h2>
-      <p class="lead">Fotos das minhas últimas viagens.</p>
+      <span class="kicker reveal">Diário de bordo</span>
+      <h2 id="h-viagens" class="reveal">De Gramado a Aracaju: <span class="grad">alguns dos meus destinos.</span></h2>
+      <p class="lead reveal">Fotos das minhas últimas viagens.</p>
     </div>
     <div class="trips">
-      <figure class="trip"><img src="img/viagem-canela.jpg" alt="Catedral de Pedra em Canela, na Serra Gaúcha" width="266" height="471" loading="lazy"><figcaption><small>Canela · RS</small><b>Catedral de Pedra</b></figcaption></figure>
-      <figure class="trip"><img src="img/viagem-gramado.jpg" alt="Árvores iluminadas à noite em Gramado" width="210" height="471" loading="lazy"><figcaption><small>Gramado · RS</small><b>Noite de luzes</b></figcaption></figure>
-      <figure class="trip"><img src="img/viagem-aracaju-arcos.jpg" alt="Arcos iluminados da Orla de Atalaia em Aracaju" width="354" height="472" loading="lazy"><figcaption><small>Aracaju · SE</small><b>Arcos da Orla de Atalaia</b></figcaption></figure>
-      <figure class="trip"><img src="img/viagem-aracaju-caranguejo.jpg" alt="Escultura do caranguejo gigante na orla de Aracaju" width="267" height="472" loading="lazy"><figcaption><small>Aracaju · SE</small><b>Caranguejo da Orla</b></figcaption></figure>
+      <figure class="trip reveal"><img src="img/viagem-canela.jpg" alt="Catedral de Pedra em Canela, na Serra Gaúcha" width="266" height="471" loading="lazy"><figcaption><small>Canela · RS</small><b>Catedral de Pedra</b></figcaption></figure>
+      <figure class="trip reveal"><img src="img/viagem-gramado.jpg" alt="Árvores iluminadas à noite em Gramado" width="210" height="471" loading="lazy"><figcaption><small>Gramado · RS</small><b>Noite de luzes</b></figcaption></figure>
+      <figure class="trip reveal"><img src="img/viagem-aracaju-arcos.jpg" alt="Arcos iluminados da Orla de Atalaia em Aracaju" width="354" height="472" loading="lazy"><figcaption><small>Aracaju · SE</small><b>Arcos da Orla de Atalaia</b></figcaption></figure>
+      <figure class="trip reveal"><img src="img/viagem-aracaju-caranguejo.jpg" alt="Escultura do caranguejo gigante na orla de Aracaju" width="267" height="472" loading="lazy"><figcaption><small>Aracaju · SE</small><b>Caranguejo da Orla</b></figcaption></figure>
     </div>
-  </div>
-</section>
-
-<!-- 7.3 BOTÃO DE COMPRA -->
-<section class="cta-band" aria-label="Comprar o guia">
-  <div class="wrap">
-    <div>
-      <b>Guia + 5 bônus por R$ 29,90</b>
-      <span>Pagamento único · acesso imediato · garantia de 7 dias</span>
-    </div>
-    <a class="btn" href="https://pay.kiwify.com.br/9yKvk0i">Quero o guia agora <svg><use href="#i-arrow"/></svg></a>
   </div>
 </section>
 
 <!-- 7.4 COISAS BOAS DE TER COMPRADO: ANTES E DEPOIS -->
-<section class="light" aria-labelledby="h-compara">
+<section class="dark" aria-labelledby="h-compara">
   <div class="wrap">
     <div class="head center">
-      <span class="eyebrow">Antes e depois</span>
-      <h2 id="h-compara">Sem o guia e <span class="serif">com o guia</span></h2>
+      <span class="kicker reveal">Duas pessoas, o mesmo salário</span>
+      <h2 id="h-compara" class="reveal">Uma continua sonhando. <span class="grad">A outra embarca.</span></h2>
     </div>
-    <div class="compare" role="table" aria-label="Comparação entre sem o guia e com o guia">
-      <div class="compare-head" role="row"><span role="columnheader">Sem o guia</span><span role="columnheader">Com o guia</span></div>
-      <div class="compare-row" role="row"><span role="cell"><svg><use href="#i-x"/></svg>Pontos espalhados em vários programas, vencendo</span><span role="cell"><svg><use href="#i-check"/></svg>Tudo concentrado em um programa flexível</span></div>
-      <div class="compare-row" role="row"><span role="cell"><svg><use href="#i-x"/></svg>Transfere quando lembra</span><span role="cell"><svg><use href="#i-check"/></svg>Transfere só em promoção, e só o que vai usar</span></div>
-      <div class="compare-row" role="row"><span role="cell"><svg><use href="#i-x"/></svg>Paga anuidade sem saber se compensa</span><span role="cell"><svg><use href="#i-check"/></svg>Sabe, com uma conta, se o cartão se paga</span></div>
-      <div class="compare-row" role="row"><span role="cell"><svg><use href="#i-x"/></svg>Emite com milhas mesmo quando sai mais caro</span><span role="cell"><svg><use href="#i-check"/></svg>Compara com o preço em reais antes de emitir</span></div>
-      <div class="compare-row" role="row"><span role="cell"><svg><use href="#i-x"/></svg>Dicas soltas de vídeo e de influenciador</span><span role="cell"><svg><use href="#i-check"/></svg>Um plano de 30 dias, passo a passo</span></div>
+    <div class="compare reveal">
+      <div class="c-col before">
+        <p class="c-title">Sem o guia</p>
+        <ul>
+          <li><svg><use href="#i-x"/></svg>Acha que milha é coisa de quem gasta muito</li>
+          <li><svg><use href="#i-x"/></svg>Pede cartão novo por causa da propaganda</li>
+          <li><svg><use href="#i-x"/></svg>Compra a mais só para ganhar pontos</li>
+          <li><svg><use href="#i-x"/></svg>Descobre tarde que os pontos venceram</li>
+        </ul>
+      </div>
+      <div class="c-col after">
+        <p class="c-title">Com o guia</p>
+        <ul>
+          <li><svg><use href="#i-check"/></svg>Começa com o que já gasta hoje</li>
+          <li><svg><use href="#i-check"/></svg>Sabe se o cartão vale a pena</li>
+          <li><svg><use href="#i-check"/></svg>Ganha pontos no que já ia comprar</li>
+          <li><svg><use href="#i-check"/></svg>Planeja a próxima viagem com calma</li>
+        </ul>
+      </div>
     </div>
   </div>
 </section>
 
 <!-- 7.5 BOTÃO DE COMPRA -->
 <section class="final" aria-labelledby="h-final">
-  <div class="wrap">
-    <h2 id="h-final">A próxima promoção vai chegar. <span class="serif grad">Você vai estar pronto?</span></h2>
-    <p class="lead">Promoções de transferência aparecem e somem em dias, às vezes em um único dia. Quem tem a base pronta aproveita. Quem não tem, vê passar.</p>
-    <a class="btn" href="https://pay.kiwify.com.br/9yKvk0i">Quero meu cartão de embarque <svg><use href="#i-arrow"/></svg></a>
-    <div class="chips" style="justify-content:center">
-      <span><svg><use href="#i-check"/></svg>R$ 29,90 · pagamento único</span>
-      <span><svg><use href="#i-check"/></svg>Garantia de 7 dias</span>
-    </div>
+  <div class="frame" aria-hidden="true"></div>
+  <div class="wrap final-inner">
+    <span class="kicker reveal">Última chamada</span>
+    <h2 id="h-final" class="reveal">Cada mês sem método é um mês de pontos <span class="grad">que não voltam.</span></h2>
+    <p class="lead reveal">Você vai continuar usando o cartão de qualquer jeito.<br>A única pergunta é se esses gastos vão virar <b>uma viagem</b> ou só <b>mais uma fatura.</b></p>
+    <a class="btn reveal" href="https://pay.kiwify.com.br/9yKvk0i">Quero embarcar agora <svg><use href="#i-arrow"/></svg></a>
+    <ul class="trust reveal">
+      <li><svg><use href="#i-lock"/></svg>R$ 29,90 · pagamento único</li>
+      <li><svg><use href="#i-shield"/></svg>7 dias de garantia</li>
+      <li><svg><use href="#i-mail"/></svg>Acesso imediato</li>
+    </ul>
   </div>
 </section>
 
 <!-- 8. PERGUNTAS FREQUENTES -->
-<section class="light" aria-labelledby="h-faq">
-  <div class="wrap">
-    <div class="head center">
-      <span class="eyebrow">Dúvidas frequentes</span>
-      <h2 id="h-faq">Antes de você <span class="serif">decidir</span></h2>
+<section class="cream" aria-labelledby="h-faq">
+  <div class="wrap faq-wrap">
+    <div class="head">
+      <span class="kicker reveal">Dúvidas</span>
+      <h2 id="h-faq" class="reveal">Antes de você <span class="grad">embarcar.</span></h2>
+      <a class="link-cta reveal" href="#oferta">Ir para a oferta <svg><use href="#i-arrow"/></svg></a>
     </div>
     <div class="faq">
-      <details><summary>Preciso ter um cartão premium para começar?</summary><p>Não. O guia começa pelo cartão que você já tem e mostra como descobrir o que ele pontua. Se fizer sentido trocar, a Fórmula 2 mostra se a anuidade compensa. Para quem gasta até cerca de R$ 3 mil por mês, a orientação é priorizar cartão sem anuidade.</p></details>
-      <details><summary>Vou mesmo emitir uma passagem em 30 dias?</summary><p>Em 30 dias você monta toda a estrutura, começa a acumular e aprende a decidir quando transferir e emitir. Quanto você vai juntar depende do seu gasto, do seu cartão e das promoções do momento. O guia não promete viagem de graça: ele ensina a fazer a conta certa para você não perder dinheiro.</p></details>
-      <details><summary>E se eu não gostar?</summary><p>Você tem 7 dias de garantia. Se achar que o guia não valeu, peça o reembolso dentro desse prazo e recebe 100% do valor de volta, sem precisar explicar o motivo.</p></details>
-      <details><summary>A compra é segura?</summary><p>Sim. O pagamento é processado pela Kiwify, em ambiente seguro. Seus dados de pagamento não passam por este site.</p></details>
-      <details><summary>Em que formato eu recebo?</summary><p>Um PDF de 15 páginas, enviado para o seu e-mail logo após a confirmação do pagamento. Dá para ler no celular ou imprimir as fichas.</p></details>
-      <details><summary>Os dados de cartões e promoções não vão ficar desatualizados?</summary><p>Os números foram levantados em 06/10/2026 e o guia sempre indica conferir no site oficial. O mais valioso são as fórmulas e o método de decisão, que valem para qualquer cartão e qualquer promoção futura.</p></details>
-      <details><summary>Quanto tempo por dia eu preciso?</summary><p>A primeira semana soma 2h35 de tarefas, cerca de 20 minutos por dia. Depois disso é acompanhar promoções e usar o portal de compras quando for comprar online.</p></details>
-      <details><summary>Isso é consultoria financeira?</summary><p>Não. É um conteúdo educativo que ensina o método e as contas. As decisões são suas, e o guia mostra como tomá-las com segurança.</p></details>
+      <details><summary>Nunca juntei uma milha. O guia serve para mim?</summary><p>Ele foi feito exatamente para você. Tudo é explicado em linguagem simples, um passo por dia, sem precisar saber nada antes.</p></details>
+      <details><summary>Preciso ter cartão Black ou ganhar muito?</summary><p>Não. Você começa com o cartão que já tem e com os gastos que já faz. E aprende a ganhar pontos em compras, mesmo que seu cartão não pontue.</p></details>
+      <details><summary>Vou precisar contratar cartão ou assinar clube?</summary><p>Não. Dá para fazer o guia inteiro sem contratar nada e sem gastar a mais.</p></details>
+      <details><summary>Em 30 dias vou emitir uma passagem?</summary><p>Depende do seu saldo e das regras de cada programa, então ninguém sério pode prometer isso. O que o guia garante é o caminho: ao final, você sabe exatamente o que fazer para chegar lá.</p></details>
+      <details><summary>Os bônus vêm separados?</summary><p>Não. Os 5 bônus já estão dentro do e-book, no mesmo PDF. Você recebe tudo de uma vez, sem custo extra.</p></details>
+      <details><summary>Quanto tempo por dia eu preciso?</summary><p>De 15 a 30 minutos. Cada lição é curta e termina com uma tarefa simples.</p></details>
+      <details><summary>Como eu recebo?</summary><p>Em PDF, no seu e-mail, logo após a confirmação do pagamento. Dá para ler no celular, no tablet ou no computador.</p></details>
+      <details><summary>E se eu não gostar?</summary><p>Você tem 7 dias de garantia. Se não gostar, pede o reembolso e recebe 100% do valor de volta.</p></details>
+      <details><summary>A compra é segura?</summary><p>Sim. O pagamento é processado pela Kiwify, plataforma de pagamentos para produtos digitais. Seus dados ficam protegidos.</p></details>
     </div>
   </div>
 </section>
+
 </main>
 
 <footer>
   <div class="wrap">
-    <p>Milhas Clube · Do zero ao check-in</p>
-    <p>Conteúdo educativo, não é consultoria financeira. Valores, anuidades, pontuações e promoções mudam sem aviso: confirme sempre no site oficial do banco ou do programa.</p>
+    <p class="f-brand"><svg><use href="#i-logo"/></svg>Milhas Clube · Do zero ao check-in</p>
+    <p>Conteúdo educativo, não é consultoria financeira. Programas, cartões e campanhas mudam: confirme sempre as regras vigentes nos canais oficiais. Algumas imagens desta página são ilustrativas.</p>
   </div>
 </footer>
 
 <div class="mbar">
-  <div><b>R$ 29,90</b><small>acesso imediato</small></div>
+  <div><b>R$ 29,90</b><small>7 dias de garantia</small></div>
   <a class="btn" href="https://pay.kiwify.com.br/9yKvk0i">Quero o guia</a>
 </div>
 
