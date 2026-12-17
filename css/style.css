@@ -322,7 +322,6 @@ footer .wrap{padding-block:30px 110px;display:grid;gap:8px;text-align:center}
 .print figcaption b{color:#151A2C}
 .proof-col{display:grid;gap:24px}
 .proof-note{margin:0;padding:28px;border-radius:22px;background:#11172E;color:#FFF6EA;font-family:"Bricolage Grotesque",Arial,sans-serif;font-size:1.35rem;font-weight:700;line-height:1.3;letter-spacing:-.02em}
-.proof-disc{margin:28px 0 0;font-size:.88rem;color:#555C76}
 @media (max-width:620px){.proof{grid-template-columns:1fr}}
 
 /* Versão enxuta */
@@ -350,3 +349,13 @@ footer .wrap{padding-block:30px 110px;display:grid;gap:8px;text-align:center}
 .pass .pass-grid span{white-space:nowrap;font-size:.92rem}
 @media (max-width:620px){.pass-photo{height:200px}.pass-dest b{font-size:1.75rem}.pass .pass-grid{gap:10px}.pass .pass-grid div{letter-spacing:.06em}.pass .pass-grid span{font-size:.84rem}.pass-call{font-size:1.35rem}.barcode{max-width:130px}}
 @media (prefers-reduced-motion:reduce){.pass-photo img{transition:none}}
+
+/* Feedbacks de leitores */
+.fbs{margin-top:64px;text-align:center}
+.fbs h3{font-size:clamp(1.7rem,3.4vw,2.5rem);line-height:1.1;letter-spacing:-.03em}
+.fb-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;max-width:860px;margin:28px auto 0}
+.fb{margin:0;display:flex;flex-direction:column;justify-content:center;gap:14px;padding:22px;border-radius:24px;background:#0B141A;box-shadow:0 30px 60px -34px rgba(80,50,20,.6)}
+.fb img{display:block;width:100%;max-width:340px;height:auto;margin:auto;border-radius:12px}
+.fb figcaption{font-size:.86rem;font-weight:600;color:#FFC768}
+.fb-disc{margin:16px 0 0;font-size:.88rem;color:#555C76}
+@media (max-width:620px){.fb-grid{grid-template-columns:1fr;gap:16px}.fb{padding:16px}}
