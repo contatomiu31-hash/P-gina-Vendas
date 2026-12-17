@@ -313,9 +313,6 @@ footer .wrap{padding-block:30px 110px;display:grid;gap:8px;text-align:center}
 .ticket-list .bonus-list li svg{color:var(--gold)}
 .ticket-list .bonus-list b{color:var(--cream)}
 
-/* Último quadro ocupa a linha inteira, sem sobrar sozinho */
-.bento .tile:last-child{grid-column:1/-1}
-
 /* Prints do autor */
 .proof{display:grid;grid-template-columns:1fr 1.25fr;gap:28px 24px;align-items:start}
 .print{margin:0;min-width:0}
@@ -327,3 +324,29 @@ footer .wrap{padding-block:30px 110px;display:grid;gap:8px;text-align:center}
 .proof-note{margin:0;padding:28px;border-radius:22px;background:#11172E;color:#FFF6EA;font-family:"Bricolage Grotesque",Arial,sans-serif;font-size:1.35rem;font-weight:700;line-height:1.3;letter-spacing:-.02em}
 .proof-disc{margin:28px 0 0;font-size:.88rem;color:#555C76}
 @media (max-width:620px){.proof{grid-template-columns:1fr}}
+
+/* Versão enxuta */
+.mid-cta{margin-top:44px;text-align:center}
+.hero-price{align-self:center;color:#D9DCEA}
+.hero-price b{font-family:"Bricolage Grotesque",Arial,sans-serif;font-size:1.5rem;color:#FFF6EA}
+.hero .lead b{color:#FFF6EA}
+
+/* Cartão de embarque com destinos */
+.pass-photo{position:relative;height:230px;border-radius:25px 25px 0 0;overflow:hidden;background:#11172E}
+.pass-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.12);transition:opacity 1.1s ease,transform 5s ease-out}
+.pass-photo img.on{opacity:1;transform:scale(1)}
+.pass-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(10,14,28,.88),rgba(10,14,28,.05) 60%,rgba(10,14,28,.3))}
+.pass-photo .live{position:absolute;z-index:1;top:16px;right:16px;display:inline-flex;align-items:center;gap:7px;padding:7px 12px;border-radius:999px;background:rgba(10,14,28,.7);color:#3BD99A;font-family:"JetBrains Mono",monospace;font-size:.66rem;letter-spacing:.1em;text-transform:uppercase}
+.pass-photo .live::before{content:"";width:7px;height:7px;border-radius:50%;background:#3BD99A;animation:pulse 1.8s infinite}
+.pass-dest{position:absolute;z-index:1;left:24px;right:24px;bottom:16px}
+.pass-dest small{display:block;font-family:"JetBrains Mono",monospace;font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:#FFC768}
+.pass-dest b{display:block;margin-top:4px;font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:400;font-size:2.1rem;line-height:1.1;white-space:nowrap}
+.pass .route .to{min-width:3.3em;text-align:right}
+.pass .route>div:last-child small{text-align:right}
+.pass-dest b,.route .to{transition:opacity .35s ease}
+.pass.swap .pass-dest b,.pass.swap .route .to{opacity:0}
+.pass-call{margin:0;font-family:"Bricolage Grotesque",Arial,sans-serif;font-size:1.6rem;font-weight:800;line-height:1;letter-spacing:-.03em;white-space:nowrap}
+.pass .pass-grid{grid-template-columns:.8fr 1fr 1.2fr}
+.pass .pass-grid span{white-space:nowrap;font-size:.92rem}
+@media (max-width:620px){.pass-photo{height:200px}.pass-dest b{font-size:1.75rem}.pass .pass-grid{gap:10px}.pass .pass-grid div{letter-spacing:.06em}.pass .pass-grid span{font-size:.84rem}.pass-call{font-size:1.35rem}.barcode{max-width:130px}}
+@media (prefers-reduced-motion:reduce){.pass-photo img{transition:none}}

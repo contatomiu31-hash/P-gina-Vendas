@@ -52,38 +52,42 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="wrap hero-grid">
     <div class="hero-copy">
       <h1 id="h-hero">Sua próxima <span class="serif grad">viagem</span> já está passando no seu cartão.</h1>
-      <p class="lead">Em 30 dias você sai do zero: começa a juntar milhas com o que já gasta no mês e aprende a emitir passagem quando a milha sai mais barata que o dinheiro. Sem cartão black, sem planilha complicada.</p>
+      <p class="lead">Aprenda a transformar o que você já gasta em pontos, e os pontos em passagem. <b>Do zero, em 30 dias, sem cartão black.</b></p>
       <div class="hero-cta">
         <a class="btn" href="#oferta">Quero embarcar nessa <svg><use href="#i-arrow"/></svg></a>
-        <a class="btn ghost" href="#oferta">Ver o que você leva de bônus</a>
+        <span class="hero-price">por <b>R$ 29,90</b></span>
       </div>
       <div class="chips">
-        <span><svg><use href="#i-check"/></svg>Acesso imediato</span>
         <span><svg><use href="#i-check"/></svg>Feito para iniciantes</span>
         <span><svg><use href="#i-check"/></svg>5 bônus inclusos</span>
+        <span><svg><use href="#i-check"/></svg>7 dias de garantia</span>
       </div>
     </div>
 
-    <div class="pass" role="img" aria-label="Cartão de embarque: de zero para check-in em 30 dias, passageiro você, assento 1A">
+    <div class="pass" role="img" aria-label="Cartão de embarque ilustrativo, de casa para o seu próximo destino. Passageiro: você. Assento 1A, janela. Pagamento: pontos mais taxas.">
+      <div class="pass-photo">
+        <img class="on" src="img/praia.jpg" alt="" data-to="PRAIA" data-name="Aquela praia dos sonhos">
+        <img src="img/rio.jpg" alt="" data-to="RIO" data-name="Rio de Janeiro">
+        <img src="img/paris.jpg" alt="" data-to="PARIS" data-name="Paris">
+        <img src="img/porto.jpg" alt="" data-to="PORTO" data-name="Porto">
+        <span class="live">Embarque aberto</span>
+        <div class="pass-dest"><small>Seu próximo destino</small><b>Aquela praia dos sonhos</b></div>
+      </div>
       <div class="pass-body">
-        <div class="pass-row"><span>Cartão de embarque</span><span class="live">Embarque aberto</span></div>
         <div class="route">
-          <div><small>DE</small><b>ZERO</b></div>
+          <div><small>DE</small><b>CASA</b></div>
           <div class="arc"><svg><use href="#i-plane"/></svg></div>
-          <div><small>PARA</small><b>CHECK-IN</b></div>
+          <div><small>PARA</small><b class="to grad">PRAIA</b></div>
         </div>
         <div class="pass-grid">
           <div>Passageiro<span>Você</span></div>
-          <div>Assento<span>1A</span></div>
-          <div>Voo<span>MC 030</span></div>
-          <div>Escala 1<span>Acumular</span></div>
-          <div>Escala 2<span>Cartão</span></div>
-          <div>Escala 3<span>Transferir</span></div>
+          <div>Assento<span>1A · Janela</span></div>
+          <div>Pagamento<span>Pontos + taxas</span></div>
         </div>
       </div>
       <div class="pass-tear"></div>
       <div class="pass-foot">
-        <div class="big grad">30<small>DIAS</small></div>
+        <p class="pass-call">Só falta <span class="serif grad">você.</span></p>
         <div class="barcode"></div>
       </div>
     </div>
@@ -98,6 +102,24 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </div>
 
+<!-- DESTINOS -->
+<section aria-labelledby="h-dest">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Escolha o seu destino</span>
+      <h2 id="h-dest">Para onde você iria <span class="serif grad">primeiro?</span></h2>
+      <p class="lead">No Dia 1 você escolhe a viagem. Nos outros 29, aprende o caminho até ela.</p>
+    </div>
+    <div class="dest">
+      <figure class="card-photo" style="margin:0"><img src="img/rio.jpg" alt="Pão de Açúcar e Baía de Guanabara, Rio de Janeiro" loading="lazy"><span class="tag">Nacional</span><figcaption><b>Rio de Janeiro</b><span>Brasil</span></figcaption></figure>
+      <figure class="card-photo" style="margin:0"><img src="img/paris.jpg" alt="Torre Eiffel ao entardecer às margens do Sena" loading="lazy"><span class="tag">Europa</span><figcaption><b>Paris</b><span>França</span></figcaption></figure>
+      <figure class="card-photo" style="margin:0"><img src="img/porto.jpg" alt="Cidade do Porto e ponte Dom Luís I ao pôr do sol" loading="lazy"><span class="tag">Europa</span><figcaption><b>Porto</b><span>Portugal</span></figcaption></figure>
+      <figure class="card-photo wide" style="margin:0"><img src="img/praia.jpg" alt="Praia de areia clara com mar azul-turquesa ao pôr do sol" loading="lazy"><span class="tag">Sua escolha</span><figcaption><b>Aquela praia que você sempre quis</b><span>Destino em aberto</span></figcaption></figure>
+    </div>
+    <div class="mid-cta"><a class="btn" href="#oferta">Quero planejar a minha <svg><use href="#i-arrow"/></svg></a></div>
+  </div>
+</section>
+
 <!-- DOR -->
 <section aria-labelledby="h-dor">
   <div class="wrap pain">
@@ -109,53 +131,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <span class="eyebrow">Seja sincero com você</span>
       <h2 id="h-dor">Todo mês você passa o cartão. E <span class="serif grad">nada</span> volta pra você.</h2>
       <ul class="pain-list">
-        <li><i><svg><use href="#i-x"/></svg></i>Você nem sabe em qual programa o seu cartão pontua, ou se pontua.</li>
-        <li><i><svg><use href="#i-x"/></svg></i>Vê "bônus de 80%" e não sabe se é oportunidade ou armadilha.</li>
-        <li><i><svg><use href="#i-x"/></svg></i>Já deixou pontos vencerem porque esqueceu que existiam.</li>
-        <li><i><svg><use href="#i-x"/></svg></i>Acha que milhas é coisa de quem tem cartão black e ganha muito.</li>
-        <li><i><svg><use href="#i-x"/></svg></i>Já emitiu com milhas uma passagem que sairia mais barata em dinheiro.</li>
+        <li><i><svg><use href="#i-x"/></svg></i>Não sabe se o seu cartão dá pontos.</li>
+        <li><i><svg><use href="#i-x"/></svg></i>Já deixou pontos vencerem sem perceber.</li>
+        <li><i><svg><use href="#i-x"/></svg></i>Acha que milha é coisa de quem ganha muito.</li>
       </ul>
       <p class="turn">O problema não é o seu salário. <span class="grad">É que ninguém te mostrou a conta.</span></p>
-    </div>
-  </div>
-</section>
-
-<!-- MÉTODO -->
-<section class="method" aria-labelledby="h-metodo">
-  <div class="wrap">
-    <div class="head">
-      <span class="eyebrow">O método</span>
-      <h2 id="h-metodo">Milha não é sorte. <span class="serif grad">É conta.</span></h2>
-      <p class="lead">Um caminho com 3 escalas e um destino. Você só avança quando a etapa anterior está pronta, e cada decisão sai de uma fórmula simples, não de achismo.</p>
-    </div>
-    <div class="flight">
-      <div class="flight-line" aria-hidden="true"><svg><use href="#i-plane"/></svg></div>
-      <div class="leg"><span class="dot"><svg><use href="#i-star"/></svg></span><span class="k">ESCALA 1</span><h3>Acumular pontos</h3><p>Com o que você já gasta, concentrado em um programa flexível como Livelo ou Esfera.</p></div>
-      <div class="leg"><span class="dot"><svg><use href="#i-card"/></svg></span><span class="k">ESCALA 2</span><h3>Escolher o cartão</h3><p>Você só troca se a conta fechar. A anuidade entra no cálculo, sem ilusão.</p></div>
-      <div class="leg"><span class="dot"><svg><use href="#i-swap"/></svg></span><span class="k">ESCALA 3</span><h3>Transferir com bônus</h3><p>Pontos viram milhas só em promoção, e só a quantidade que você vai usar.</p></div>
-      <div class="leg end"><span class="dot"><svg><use href="#i-ticket"/></svg></span><span class="k">DESTINO</span><h3>Emitir a passagem</h3><p>Comparando com o preço em dinheiro. Se a milha sair mais cara, você paga em reais.</p></div>
-    </div>
-    <div class="stats">
-      <div class="stat"><b class="grad">25% a 120%</b><p>Faixa de bônus de transferência nas campanhas de 2026 citadas no guia.</p></div>
-      <div class="stat"><b class="grad">15 a 30 min</b><p>É o tempo de cada dia. Uma lição curta por vez, durante 30 dias.</p></div>
-      <div class="stat"><b class="grad">R$ 0</b><p>Para criar as contas e começar a acumular com o cartão que você já tem.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- DESTINOS -->
-<section style="padding-top:0" aria-labelledby="h-dest">
-  <div class="wrap">
-    <div class="head">
-      <span class="eyebrow">Dia 1 do guia</span>
-      <h2 id="h-dest">Tudo começa escolhendo <span class="serif grad">para onde</span> você quer ir.</h2>
-      <p class="lead">Sua viagem-alvo vira a sua meta de milhas. A partir dela, cada decisão do guia tem um porquê: qual cartão usar, quando transferir e quanto.</p>
-    </div>
-    <div class="dest">
-      <figure class="card-photo" style="margin:0"><img src="img/rio.jpg" alt="Pão de Açúcar e Baía de Guanabara, Rio de Janeiro" loading="lazy"><span class="tag">Nacional</span><figcaption><b>Rio de Janeiro</b><span>Brasil</span></figcaption></figure>
-      <figure class="card-photo" style="margin:0"><img src="img/paris.jpg" alt="Torre Eiffel ao entardecer às margens do Sena" loading="lazy"><span class="tag">Europa</span><figcaption><b>Paris</b><span>França</span></figcaption></figure>
-      <figure class="card-photo" style="margin:0"><img src="img/porto.jpg" alt="Cidade do Porto e ponte Dom Luís I ao pôr do sol" loading="lazy"><span class="tag">Europa</span><figcaption><b>Porto</b><span>Portugal</span></figcaption></figure>
-      <figure class="card-photo wide" style="margin:0"><img src="img/praia.jpg" alt="Praia de areia clara com mar azul-turquesa ao pôr do sol" loading="lazy"><span class="tag">Sua escolha</span><figcaption><b>Aquela praia que você sempre quis</b><span>Destino em aberto</span></figcaption></figure>
     </div>
   </div>
 </section>
@@ -166,7 +146,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="head">
       <span class="eyebrow">O que tem dentro</span>
       <h2 id="h-dentro">Tudo o que você precisa. <span class="serif">Nada</span> do que te confunde.</h2>
-      <p class="lead">64 páginas diretas, com tarefas curtas e um jeito claro de saber se deu certo no fim de cada dia.</p>
     </div>
     <div class="bento">
       <div class="tile book">
@@ -175,19 +154,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
         <div style="display:grid;gap:12px">
           <span class="eyebrow">O guia</span>
-          <h3>4 semanas, 30 lições, 5 fórmulas, 5 fichas.</h3>
-          <p>Leia na ordem, marque cada dia e no fim de 30 dias você sabe exatamente quando transferir e quando emitir.</p>
+          <h3>30 lições curtas. Uma por dia.</h3>
+          <p>Você lê, faz uma tarefa simples e já sabe se deu certo. Leva de 15 a 30 minutos.</p>
         </div>
       </div>
-      <div class="tile"><span class="ic"><svg><use href="#i-cal"/></svg></span><span class="pg">Pág. 14</span><h3>O caminho de 30 dias</h3><p>Uma lição por dia, de 15 a 30 minutos cada.</p></div>
-      <div class="tile"><span class="ic"><svg><use href="#i-target"/></svg></span><span class="pg">Pág. 17 a 19</span><h3>Sua viagem-alvo</h3><p>Pesquise um voo real e transforme em meta de milhas.</p></div>
-      <div class="tile"><span class="ic"><svg><use href="#i-shield"/></svg></span><span class="pg">Pág. 21</span><h3>Conta sem golpe</h3><p>Cadastro seguro no canal oficial e o que você nunca deve informar a ninguém.</p></div>
-      <div class="tile"><span class="ic"><svg><use href="#i-cart"/></svg></span><span class="pg">Pág. 24 a 31</span><h3>Shopping do programa</h3><p>Pontos extras nas compras online que você já faz.</p></div>
-      <div class="tile"><span class="ic"><svg><use href="#i-calc"/></svg></span><span class="pg">Pág. 37 e 41</span><h3>Clube e cartão na ponta do lápis</h3><p>Descubra se a assinatura e a anuidade se pagam.</p></div>
-      <div class="tile"><span class="ic"><svg><use href="#i-chart"/></svg></span><span class="pg">Pág. 7 a 13</span><h3><span class="mini-bonus">Bônus</span> Guia dos 5 programas</h3><p>Livelo, Esfera, Smiles, LATAM Pass e Azul, com o mapa de para onde cada ponto pode ir.</p></div>
-      <div class="tile"><span class="ic"><svg><use href="#i-calc"/></svg></span><span class="pg">Pág. 50</span><h3><span class="mini-bonus">Bônus</span> Tabela do milheiro</h3><p>Ótimo, bom ou caro? Compare o seu custo com o mercado de 2026.</p></div>
-      <div class="tile"><span class="ic"><svg><use href="#i-ticket"/></svg></span><span class="pg">Pág. 52 a 55</span><h3><span class="mini-bonus">Bônus</span> Emissão clique a clique</h3><p>Da busca ao check-in, mais um estudo de caso completo com números.</p></div>
-      <div class="tile"><span class="ic"><svg><use href="#i-list"/></svg></span><span class="pg">Pág. 57 a 61</span><h3><span class="mini-bonus">Bônus</span> 5 fichas e checklist</h3><p>Tudo anotado num lugar só e 13 verificações antes de transferir e emitir.</p></div>
+      <div class="tile"><span class="ic"><svg><use href="#i-swap"/></svg></span><h3><span class="mini-bonus">Bônus</span> Os 5 programas</h3><p>Livelo, Esfera, Smiles, LATAM Pass e Azul, sem enrolação.</p></div>
+      <div class="tile"><span class="ic"><svg><use href="#i-calc"/></svg></span><h3><span class="mini-bonus">Bônus</span> Tabela do milheiro</h3><p>Bata o olho e saiba: está ótimo, bom ou caro.</p></div>
+      <div class="tile"><span class="ic"><svg><use href="#i-ticket"/></svg></span><h3><span class="mini-bonus">Bônus</span> Emissão clique a clique</h3><p>Da busca da passagem ao check-in, com um exemplo completo.</p></div>
+      <div class="tile"><span class="ic"><svg><use href="#i-list"/></svg></span><h3><span class="mini-bonus">Bônus</span> 5 fichas e checklist</h3><p>Confira tudo antes de transferir e emitir.</p></div>
     </div>
   </div>
 </section>
@@ -197,43 +171,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="wrap">
     <div class="head">
       <span class="eyebrow">Seu plano de voo</span>
-      <h2 id="h-plano">4 semanas para sair do zero e saber <span class="serif grad">exatamente</span> quando agir.</h2>
+      <h2 id="h-plano">Do zero ao plano pronto em <span class="serif grad">4 semanas.</span></h2>
     </div>
     <div class="weeks">
-      <div class="week"><span class="n">01</span><span class="k">Semana 1 · A base</span><p>Viagem-alvo escolhida, conta criada, cartão investigado e saldos anotados.</p></div>
-      <div class="week"><span class="n">02</span><span class="k">Semana 2 · Pontos extras</span><p>Portal de compras no que você já ia comprar, com cada pontuação anotada.</p></div>
-      <div class="week"><span class="n">03</span><span class="k">Semana 3 · O cartão certo</span><p>Você compara seu cartão com 1 ou 2 opções e decide se pede outro.</p></div>
-      <div class="week last"><span class="n">04</span><span class="k">Semana 4 · Pronto para emitir</span><p>Acompanha promoções, calcula a transferência e escolhe a hora certa.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- PARA QUEM -->
-<section style="padding-top:0" aria-labelledby="h-quem">
-  <div class="wrap">
-    <div class="head">
-      <span class="eyebrow">Para quem é</span>
-      <h2 id="h-quem">Feito para quem está começando <span class="serif grad">do zero mesmo.</span></h2>
-    </div>
-    <div class="fit">
-      <div class="fit-col yes">
-        <h3>É para você se</h3>
-        <ul>
-          <li><svg><use href="#i-check"/></svg><span>Você tem cartão de crédito e paga a fatura inteira todo mês.</span></li>
-          <li><svg><use href="#i-check"/></svg><span>Nunca juntou milhas, ou juntou e não sabe o que fazer com elas.</span></li>
-          <li><svg><use href="#i-check"/></svg><span>Quer viajar mais sem gastar mais do que já gasta.</span></li>
-          <li><svg><use href="#i-check"/></svg><span>Prefere um passo a passo claro a horas de vídeo no YouTube.</span></li>
-          <li><svg><use href="#i-check"/></svg><span>Quer decidir com números, não com promessa de influenciador.</span></li>
-        </ul>
-      </div>
-      <div class="fit-col no">
-        <h3>Não é para você se</h3>
-        <ul>
-          <li><svg><use href="#i-x"/></svg><span>Você parcela a fatura ou entra no rotativo. Os juros custam mais do que qualquer milha rende.</span></li>
-          <li><svg><use href="#i-x"/></svg><span>Procura viagem de graça garantida. Isso não existe, e o guia é honesto sobre isso.</span></li>
-          <li><svg><use href="#i-x"/></svg><span>Quer comprar e vender milhas como negócio. O foco aqui é emitir as suas passagens.</span></li>
-        </ul>
-      </div>
+      <div class="week"><span class="n">01</span><span class="k">Semana 1 · A base</span><p>Escolha a viagem e descubra os pontos que você já tem.</p></div>
+      <div class="week"><span class="n">02</span><span class="k">Semana 2 · Pontos extras</span><p>Ganhe pontos no que você já ia comprar.</p></div>
+      <div class="week"><span class="n">03</span><span class="k">Semana 3 · O cartão certo</span><p>Veja se o seu vale a pena ou se é hora de trocar.</p></div>
+      <div class="week last"><span class="n">04</span><span class="k">Semana 4 · Pronto para emitir</span><p>Saiba a hora de transferir e a hora de emitir.</p></div>
     </div>
   </div>
 </section>
@@ -266,6 +210,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <figcaption><b>Pontos entrando todo mês</b> no Clube Livelo que eu assino.</figcaption>
       </figure>
     </div>
+    <div class="mid-cta"><a class="btn" href="#oferta">Quero aprender também <svg><use href="#i-arrow"/></svg></a></div>
     <p class="proof-disc">Resultados meus. Os seus dependem dos seus gastos, do seu cartão e dos programas que usar. Clube é opcional.</p>
   </div>
 </section>
@@ -285,18 +230,17 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="ticket-list">
         <h3>Você recebe</h3>
         <ul>
-          <li><svg><use href="#i-check"/></svg><span>Guia completo em PDF, 64 páginas</span></li>
-          <li><svg><use href="#i-check"/></svg><span>30 lições, cada uma com um jeito claro de saber se deu certo</span></li>
-          <li><svg><use href="#i-check"/></svg><span>As 5 fórmulas que decidem cartão, transferência e emissão</span></li>
-          <li><svg><use href="#i-check"/></svg><span>Plano de 30 dias, semana a semana</span></li>
+          <li><svg><use href="#i-check"/></svg><span>E-book completo, 64 páginas</span></li>
+          <li><svg><use href="#i-check"/></svg><span>30 lições curtas, uma por dia</span></li>
+          <li><svg><use href="#i-check"/></svg><span>As 5 contas que decidem tudo, explicadas</span></li>
         </ul>
         <h3 class="bonus-title"><span class="bonus-tag">+ Bônus</span>Inclusos no e-book, sem pagar nada a mais</h3>
         <ul class="bonus-list">
-          <li><svg><use href="#i-star"/></svg><span><b>Bônus 1:</b> Guia dos 5 programas (Livelo, Esfera, Smiles, LATAM Pass e Azul) com mapa de transferências</span></li>
-          <li><svg><use href="#i-star"/></svg><span><b>Bônus 2:</b> Tabela do milheiro: saiba na hora se o seu custo está ótimo, bom ou caro</span></li>
-          <li><svg><use href="#i-star"/></svg><span><b>Bônus 3:</b> Emissão clique a clique, da busca da passagem ao check-in</span></li>
-          <li><svg><use href="#i-star"/></svg><span><b>Bônus 4:</b> Estudo de caso ilustrativo: um exemplo completo, com números, do zero ao check-in</span></li>
-          <li><svg><use href="#i-star"/></svg><span><b>Bônus 5:</b> 5 fichas para imprimir, com o checklist final antes de transferir e emitir</span></li>
+          <li><svg><use href="#i-star"/></svg><span><b>Bônus 1:</b> Guia dos 5 programas</span></li>
+          <li><svg><use href="#i-star"/></svg><span><b>Bônus 2:</b> Tabela do milheiro</span></li>
+          <li><svg><use href="#i-star"/></svg><span><b>Bônus 3:</b> Emissão clique a clique</span></li>
+          <li><svg><use href="#i-star"/></svg><span><b>Bônus 4:</b> Estudo de caso com números</span></li>
+          <li><svg><use href="#i-star"/></svg><span><b>Bônus 5:</b> 5 fichas para imprimir</span></li>
         </ul>
       </div>
       <div class="ticket-buy">
@@ -311,7 +255,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="seal">7<small>DIAS</small></div>
       <div>
         <h3 style="margin-bottom:6px">Garantia incondicional de 7 dias</h3>
-        <p>Leia o guia e faça as primeiras lições. Se achar que não valeu, peça o reembolso em até 7 dias e você recebe 100% do valor de volta.</p>
+        <p>Não gostou? Peça o reembolso em até 7 dias e receba 100% do valor de volta.</p>
       </div>
     </div>
   </div>
@@ -325,12 +269,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <h2 id="h-faq">Antes de você <span class="serif">decidir</span></h2>
     </div>
     <div class="faq">
-      <details><summary>Preciso ter um cartão premium para começar?</summary><p>Não. O guia começa pelo cartão que você já tem e mostra como descobrir o que ele pontua. Se fizer sentido trocar, a Fórmula 2 mostra se a anuidade compensa. E se o seu cartão não pontua, você aprende outros caminhos, como as compras bonificadas.</p></details>
-      <details><summary>Vou mesmo emitir uma passagem em 30 dias?</summary><p>O guia não garante isso. Quem já tem pontos parados pode conseguir emitir dentro dos 30 dias. Quem começa do zero termina com as contas abertas, os saldos organizados e a primeira emissão planejada para os meses seguintes. O prazo depende do seu gasto, do seu cartão, das promoções e da disponibilidade de assentos.</p></details>
-      <details><summary>Os dados de cartões e promoções não vão ficar desatualizados?</summary><p>Os dados foram consultados entre setembro e novembro de 2026, e o guia sempre indica conferir no site oficial. O mais valioso são as fórmulas e o método de decisão, que valem para qualquer cartão e qualquer promoção futura.</p></details>
-      <details><summary>Quanto tempo por dia eu preciso?</summary><p>De 15 a 30 minutos por dia, durante 30 dias. Depois disso é acompanhar promoções e usar o portal de compras quando for comprar online.</p></details>
-      <details><summary>Em que formato eu recebo?</summary><p>Um PDF de 64 páginas, enviado para o seu e-mail logo após a confirmação do pagamento. Os 5 bônus já vêm dentro dele. Dá para ler no celular ou imprimir as fichas.</p></details>
-      <details><summary>Isso é consultoria financeira?</summary><p>Não. É um conteúdo educativo que ensina o método e as contas. As decisões são suas, e o guia mostra como tomá-las com segurança.</p></details>
+      <details><summary>Preciso de cartão black ou de gastar muito?</summary><p>Não. Você começa com o cartão que já tem. Se ele não pontuar, aprende outros caminhos, como as compras bonificadas.</p></details>
+      <details><summary>Vou emitir uma passagem em 30 dias?</summary><p>O guia não garante isso. Quem já tem pontos pode conseguir. Quem começa do zero termina com a primeira emissão planejada para os meses seguintes.</p></details>
+      <details><summary>Como eu recebo?</summary><p>Em PDF, no seu e-mail, logo após a confirmação do pagamento. Os 5 bônus já vêm dentro dele.</p></details>
+      <details><summary>E se as regras dos programas mudarem?</summary><p>O método continua valendo. Os dados são de junho a novembro de 2026, e o guia mostra onde conferir as regras atuais.</p></details>
+      <details><summary>Para quem não é?</summary><p>Para quem parcela a fatura ou paga juros no cartão: nesse caso, organize as contas primeiro. E para quem quer vender milhas.</p></details>
     </div>
   </div>
 </section>
@@ -339,7 +282,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <section class="final" aria-labelledby="h-final">
   <div class="wrap">
     <h2 id="h-final">A próxima promoção vai chegar. <span class="serif grad">Você vai estar pronto?</span></h2>
-    <p class="lead">Promoções de transferência aparecem e somem em dias, às vezes em um único dia. Quem tem a base pronta aproveita. Quem não tem, vê passar.</p>
+    <p class="lead">Quem tem a base pronta aproveita. Quem não tem, vê passar.</p>
     <a class="btn" href="https://pay.kiwify.com.br/9yKvk0i">Quero meu cartão de embarque <svg><use href="#i-arrow"/></svg></a>
     <div class="chips" style="justify-content:center">
       <span><svg><use href="#i-check"/></svg>R$ 29,90 · pagamento único</span>
