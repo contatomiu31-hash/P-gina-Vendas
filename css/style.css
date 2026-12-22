@@ -357,5 +357,4 @@ footer .wrap{padding-block:30px 110px;display:grid;gap:8px;text-align:center}
 .fb{margin:0;display:flex;flex-direction:column;justify-content:center;gap:14px;padding:22px;border-radius:24px;background:#0B141A;box-shadow:0 30px 60px -34px rgba(80,50,20,.6)}
 .fb img{display:block;width:100%;max-width:340px;height:auto;margin:auto;border-radius:12px}
 .fb figcaption{font-size:.86rem;font-weight:600;color:#FFC768}
-.fb-disc{margin:16px 0 0;font-size:.88rem;color:#555C76}
 @media (max-width:620px){.fb-grid{grid-template-columns:1fr;gap:16px}.fb{padding:16px}}
